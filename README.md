@@ -4,7 +4,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B%20%7C%20HarmonyOS%20Lite-0E1924)](https://github.com/kadircanak-collab/Vakit/releases)
 [![License: MIT](https://img.shields.io/badge/Lisans-MIT-F59E0B.svg)](LICENSE)
 
-**Vakit**; tamamen reklamsız, takipçisiz, açık kaynaklı ve sıfıra yakın pil tüketimi hedefiyle geliştirilmiş modern bir **Namaz Vakitleri** uygulamasıdır. Android akıllı telefonlar ve **Huawei Watch Fit / GT serisi (HarmonyOS Lite Wearable)** akıllı saatler için tasarlanmıştır.
+**Vakit**; tamamen reklamsız, takipçisiz, açık kaynaklı ve sıfıra yakın pil tüketimi hedefiyle geliştirilmiş modern bir **Namaz Vakitleri** uygulamasıdır. Android akıllı telefonlar için tasarlanmıştır.
 
 ---
 
@@ -22,12 +22,6 @@
   - Her iki bileşen de geri sayım için Android sisteminin yerleşik `Chronometer` bileşenini kullanır; uygulama CPU'sunu uyandırmaz.
 - **Dini Günler & Geceler Takvimi:** Resmi Diyanet takvimine göre Kandiller (Regaib, Miraç, Berat, Kadir, Mevlid), Ramazan ve Kurban Bayramları (+ Arefe), Üç Aylar, Hicri Yılbaşı ve Aşure Günü listesi ile yaklaşan gün geri sayımı.
 - **Otomatik Yenileme & Sürüm Kontrolü:** Yalnızca uygulama açıldığında (en fazla 12 saatte bir) yıl değişimi için vakit verilerini ve GitHub Releases üzerinden yeni uygulama sürümlerini denetler.
-
-### Akıllı Saat Uygulaması (Huawei Watch Fit / GT — Lite Wearable)
-- **Tamamen Çevrimdışı Çalışma:** Bluetooth bağlantısı kopsa bile saat kendi yerel hafızasındaki verilerle çalışmaya devam eder (81 il yerleşik + telefondan aktarılan yıllık `VKT1` Diyanet verisi desteği).
-- **AMOLED Dostu Arayüz:** Saf siyah (`#000000`) zemin üzerinde tek bakışta kalan süre, günün 6 vakti, yarının vakitleri ve Hicri tarih.
-- **Ultra Hafif:** Kapalıyken 0 RAM / 0 CPU tüketimi; yalnızca birkaç yüz KB paket boyutu.
-- **Akıllı Saat Bildirimleri:** Bluetooth bağlıyken Android uygulamasının ürettiği vakit ve ön uyarı bildirimleri Huawei Sağlık (Health) üzerinden saate otomatik iletilir.
 
 ---
 
