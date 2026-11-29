@@ -6,11 +6,12 @@
 
 - **Sadece HTTPS (TLS 1.2 / 1.3):** `network_security_config.xml` ve `usesCleartextTraffic="false"` ile şifresiz tüm HTTP trafiği engellenir; yalnızca işletim sisteminin güvendiği kök sertifikalar kabul edilir.
 - **İzin Verilen Sunucular (Host Allowlist):** Uygulama yalnızca namaz vakitleri için `ezanvakti.imsakiyem.com` / `ezanvakti.emushaf.net` ve isteğe bağlı sürüm kontrolü için `api.github.com` adreslerine bağlanır.
-- **Minimum İzin Seti (5 Temel İzin):**
+- **Minimum İzin Seti (Temel Alarm & Bildirim İzinleri):**
   - `INTERNET` — Yalnızca il/ilçe seçildiğinde Diyanet yıllık verisini indirmek ve sürüm denetimi için.
   - `POST_NOTIFICATIONS` — Namaz vakti ve ön uyarı bildirimlerini göstermek için.
-  - `SCHEDULE_EXACT_ALARM` — Bildirimlerin tam namaz dakikasında tetiklenmesi için.
+  - `SCHEDULE_EXACT_ALARM` & `USE_EXACT_ALARM` — Bildirimlerin derin uykuda dahi tam namaz dakikasında tetiklenmesi için.
   - `RECEIVE_BOOT_COMPLETED` — Cihaz yeniden başlatıldığında bir sonraki vakit alarmını yeniden kurmak için.
+  - `WAKE_LOCK` — Yalnızca vakit alarmı tetiklendiğinde bildirimi oluşturup bir sonraki alarmı kurana kadar (~50 ms, azami 5 sn) işlemciyi kısa süreli uyanık tutmak için.
   - `VIBRATE` — Bildirim titreşimi için.
   - *(Konum/GPS, Kişiler, Depolama, Paket Yükleme, Erişilebilirlik veya Arka Plan Servisi izni kullanılmaz.)*
 - **Veri & Yedekleme Koruması:** `allowBackup="false"` ve `dataExtractionRules` ile uygulama verilerinin dışarıya yedeklenmesi kapalıdır.
