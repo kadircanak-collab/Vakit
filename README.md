@@ -19,6 +19,7 @@
   - İsteğe bağlı 4×2 koyu tema Ana Ekran Widget'ı.
   - İsteğe bağlı sessiz Bildirim Çekmecesi özet kartı.
   - Her iki bileşen de geri sayım için Android sisteminin yerleşik `Chronometer` bileşenini kullanır; uygulama CPU'sunu uyandırmaz.
+- **Kıble Pusulası (Seçili İl veya İsteğe Bağlı Konum):** Gerçek Kuzey (manyetik sapma) düzeltmeli akıcı pusula arayüzü, Kabe uzaklığı ve hizalanma titreşimi. Varsayılan olarak seçili ilinizin koordinatlarını kullanır (konum izni istemez); isterseniz tek dokunuşla anlık GPS konumuna geçebilirsiniz. Pusula sensörü yalnızca Kıble sekmesi açıkken çalışır.
 - **Dini Günler & Geceler Takvimi:** Resmi Diyanet takvimine göre Kandiller (Regaib, Miraç, Berat, Kadir, Mevlid), Ramazan ve Kurban Bayramları (+ Arefe), Üç Aylar, Hicri Yılbaşı ve Aşure Günü listesi ile yaklaşan gün geri sayımı.
 - **Otomatik Yenileme & Sürüm Kontrolü:** Yalnızca uygulama açıldığında (en fazla 12 saatte bir) yıl değişimi için vakit verilerini ve GitHub Releases üzerinden yeni uygulama sürümlerini denetler.
 
@@ -35,7 +36,7 @@
 ## Gizlilik & Pil İlkeleri
 
 - **Reklam Yok:** Hiçbir reklam ağı veya analiz SDK'sı içermez.
-- **Konum Takibi Yok:** GPS izni istemez; kullanıcı il/ilçe seçimini kendisi yapar.
+- **Konum Takibi Yok:** Varsayılan olarak GPS izni istemez; konum izni yalnızca kullanıcı Kıble sekmesinde isteğe bağlı "Konumum (GPS)" seçeneğini seçerse tek seferlik ön plan okuması için talep edilir (arka plan konum erişimi yoktur).
 - **Kişisel Veri Toplama Yok:** Tüm tercihler ve yıllık vakit tabloları yalnızca cihazınızda saklanır.
 - **Güvenlik:** Ayrıntılı güvenlik mimarisi ve APK doğrulama sertifika parmak izi için [SECURITY.md](SECURITY.md) dosyasına bakın.
 
