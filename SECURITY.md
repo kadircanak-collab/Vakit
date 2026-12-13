@@ -12,8 +12,9 @@
   - `SCHEDULE_EXACT_ALARM` & `USE_EXACT_ALARM` — Bildirimlerin derin uykuda dahi tam namaz dakikasında tetiklenmesi için.
   - `RECEIVE_BOOT_COMPLETED` — Cihaz yeniden başlatıldığında bir sonraki vakit alarmını yeniden kurmak için.
   - `WAKE_LOCK` — Yalnızca vakit alarmı tetiklendiğinde bildirimi oluşturup bir sonraki alarmı kurana kadar (~50 ms, azami 5 sn) işlemciyi kısa süreli uyanık tutmak için.
-  - `VIBRATE` — Bildirim titreşimi için.
-  - *(Konum/GPS, Kişiler, Depolama, Paket Yükleme, Erişilebilirlik veya Arka Plan Servisi izni kullanılmaz.)*
+  - `VIBRATE` — Bildirim ve kıble hizalanma titreşimi için.
+  - `ACCESS_COARSE_LOCATION` & `ACCESS_FINE_LOCATION` *(İsteğe Bağlı, Yalnızca Ön Plan)* — Yalnızca kullanıcı Kıble sekmesinde "Konumum (GPS)" modunu seçerse tek seferlik kıble açısı hesaplamak için kullanılır. Arka plan konum izni (`ACCESS_BACKGROUND_LOCATION`) kesinlikle kullanılmaz.
+  - *(Kişiler, Depolama, Paket Yükleme, Erişilebilirlik veya Arka Plan Servisi izni kullanılmaz.)*
 - **Veri & Yedekleme Koruması:** `allowBackup="false"` ve `dataExtractionRules` ile uygulama verilerinin dışarıya yedeklenmesi kapalıdır.
 - **IPC & Intent Doğrulaması:** Tüm `BroadcastReceiver` bileşenleri yalnızca izin verilen sistem/uygulama eylemlerini işler; dış URL yönlendirmeleri yalnızca `https://github.com/.../releases` adresleriyle sınırlıdır.
 - **Kod Sıkıştırma (R8):** Release APK derlemeleri `isMinifyEnabled = true`, `isShrinkResources = true` ve `isDebuggable = false` ile üretilir.
