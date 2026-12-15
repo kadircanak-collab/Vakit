@@ -12,9 +12,11 @@
 
 - **Diyanet Uyumlu Yıllık Veri (81 İl & Tüm İlçeler):** Seçtiğiniz il ve ilçelerin 1 tam yıllık namaz vakti verisi tek seferde indirilir ve cihazda çevrimdışı olarak saklanır. İnternet erişimi olmadığında Diyanet hesaplama parametreleriyle kalibre edilmiş çevrimdışı astronomik hesaplayıcı otomatik devreye girer.
 - **Sıfıra Yakın Pil Tüketimi:** Sürekli çalışan arka plan servisi (`Foreground Service`) veya GPS taraması kullanmaz. Yalnızca Android'in yerleşik `AlarmManager` mekanizmasıyla vakit geçişlerinde birkaç milisaniyeliğine uyanır.
-- **Özelleştirilebilir Bildirimler & Ön Uyarı:**
+- **Özelleştirilebilir Bildirimler, Alarm / Ezan Sesi & Ön Uyarı:**
   - `İmsak, Güneş, Öğle, İkindi, Akşam, Yatsı` vakitlerinin her biri için bağımsız vakit bildirimi açma/kapatma.
-  - İsteğe bağlı **Ön Uyarı Bildirimi** (10, 15, 20, 30 veya 45 dakika önce) ve ön uyarı için bağımsız vakit seçimi.
+  - **Sesli Bildirim Seçenekleri:** Standart bildirim, Sessiz, **Alarm Sesi** (cihaz alarm/zil sesi seçici) veya **Ezan / Özel Ses** (dahili huzur tınısı ya da cihazınızdaki ezan/MP3 dosyası — ek depolama izni gerektirmez).
+  - **Seçilebilir Çalma Süresi:** `5 sn`, `10 sn`, `15 sn`, `30 sn`, `60 sn` veya ezan modunda `Tamamı`; bildirim üzerinden tek dokunuşla **"Sesi Durdur"** aksiyonu ve canlı önizleme.
+  - İsteğe bağlı **Ön Uyarı Bildirimi** (10, 15, 20, 30 veya 45 dakika önce), ön uyarı için bağımsız vakit seçimi ve ses tercihi.
 - **Ana Ekran Widget'ı & Bildirim Ekranı Kartı:**
   - İsteğe bağlı 4×2 koyu tema Ana Ekran Widget'ı.
   - İsteğe bağlı sessiz Bildirim Çekmecesi özet kartı.
