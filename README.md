@@ -14,7 +14,7 @@
 - **Sıfıra Yakın Pil Tüketimi:** Sürekli çalışan arka plan servisi (`Foreground Service`) veya GPS taraması kullanmaz. Yalnızca Android'in yerleşik `AlarmManager` mekanizmasıyla vakit geçişlerinde birkaç milisaniyeliğine uyanır.
 - **Özelleştirilebilir Bildirimler, Alarm / Ezan Sesi & Ön Uyarı:**
   - `İmsak, Güneş, Öğle, İkindi, Akşam, Yatsı` vakitlerinin her biri için bağımsız vakit bildirimi açma/kapatma.
-  - **Sesli Bildirim Seçenekleri:** Standart bildirim, Sessiz, **Alarm Sesi** (cihaz alarm/zil sesi seçici) veya **Ezan / Özel Ses** (dahili huzur tınısı ya da cihazınızdaki ezan/MP3 dosyası — ek depolama izni gerektirmez).
+  - **Sesli Bildirim & Meşhur Müezzin Ezanları:** Standart bildirim, Sessiz, **Alarm Sesi** veya **Ezan / Özel Ses** — uygulama içinde çevrimdışı olarak yüklü 6 meşhur müezzin ezanı (**Mekke • Şeyh Ali Ahmed Molla**, **Medine • Şeyh İsam Buhari**, **Kudüs • Mescid-i Aksa / Naci Kazzaz**, **Kahire • Şeyh Abdülbasit Abdüssamed**, **Şeyh Nasır El-Katami**, **Şeyh Mişari Raşid El-Afasi**), dahili huzur tınısı veya cihazınızdaki özel MP3/M4A dosyası (ek depolama izni gerektirmez).
   - **Seçilebilir Çalma Süresi:** `5 sn`, `10 sn`, `15 sn`, `30 sn`, `60 sn` veya ezan modunda `Tamamı`; bildirim üzerinden tek dokunuşla **"Sesi Durdur"** aksiyonu ve canlı önizleme.
   - İsteğe bağlı **Ön Uyarı Bildirimi** (10, 15, 20, 30 veya 45 dakika önce), ön uyarı için bağımsız vakit seçimi ve ses tercihi.
 - **Ana Ekran Widget'ı & Bildirim Ekranı Kartı:**
