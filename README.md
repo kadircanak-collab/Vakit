@@ -12,12 +12,13 @@
 
 - **Diyanet Uyumlu Yıllık Veri (81 İl & Tüm İlçeler):** Seçtiğiniz il ve ilçelerin 1 tam yıllık namaz vakti verisi tek seferde indirilir ve cihazda çevrimdışı olarak saklanır. İnternet erişimi olmadığında Diyanet hesaplama parametreleriyle kalibre edilmiş çevrimdışı astronomik hesaplayıcı otomatik devreye girer.
 - **Sıfıra Yakın Pil Tüketimi:** Sürekli çalışan arka plan servisi (`Foreground Service`) veya GPS taraması kullanmaz. Yalnızca Android'in yerleşik `AlarmManager` mekanizmasıyla vakit geçişlerinde birkaç milisaniyeliğine uyanır.
-- **Özelleştirilebilir Bildirimler, Alarm / Ezan Sesi & Ön Uyarı:**
+- **Özelleştirilebilir Bildirimler, Vakit Bazlı Zamanlama, 5 Türk Makamı & Meşhur Müezzinler:**
   - `İmsak, Güneş, Öğle, İkindi, Akşam, Yatsı` vakitlerinin her biri için bağımsız vakit bildirimi açma/kapatma.
-  - **Sesli Bildirim & Meşhur Müezzin Ezanları:** Standart bildirim, Sessiz, **Alarm Sesi** veya **Ezan / Özel Ses** — uygulama içinde çevrimdışı olarak yüklü 6 meşhur müezzin ezanı (**Mekke • Şeyh Ali Ahmed Molla**, **Medine • Şeyh İsam Buhari**, **Kudüs • Mescid-i Aksa / Naci Kazzaz**, **Kahire • Şeyh Abdülbasit Abdüssamed**, **Şeyh Nasır El-Katami**, **Şeyh Mişari Raşid El-Afasi**), dahili huzur tınısı veya cihazınızdaki özel MP3/M4A dosyası (ek depolama izni gerektirmez).
+  - **Vakit Öncesi / Sonrası Dakika Ayarı:** Her vakit için tam vakit, hazır kutucuklar (ör. tek dokunuşla **Sabah Ezanı = İmsak +30 dk**) veya özel dakika (`-60..+90 dk`) ayarı; Diyanet vakit sınırı geri sayımı korunarak bildirim istenen dakikada çalar.
+  - **5 Klasik Türk Ezan Makamı + 6 Meşhur Müezzin (%100 Çevrimdışı):** Tek dokunuşla **Klasik 5 Makam** (`Sabah: Saba`, `Öğle: Uşşak`, `İkindi: Rast`, `Akşam: Segah`, `Yatsı: Hicaz`) atayabilir veya her vakit için 5 Türk makamı, 6 meşhur müezzin (**Mekke • Şeyh Ali Ahmed Molla**, **Medine • Şeyh İsam Buhari**, **Kudüs • Mescid-i Aksa / Naci Kazzaz**, **Kahire • Şeyh Abdülbasit Abdüssamed**, **Şeyh Nasır El-Katami**, **Şeyh Mişari Raşid El-Afasi**), dahili huzur tınısı ya da cihazınızdaki özel MP3/M4A dosyasını seçmeden önce dinleyerek belirleyebilirsiniz.
   - **Seçilebilir Çalma Süresi:** `5 sn`, `10 sn`, `15 sn`, `30 sn`, `60 sn` veya ezan modunda `Tamamı`; bildirim üzerinden tek dokunuşla **"Sesi Durdur"** aksiyonu ve canlı önizleme.
   - **Vakit ve Ön Uyarı İçin Bağımsız Ses Tercihi:** Vakit girdiğinde çalacak ses ile ön uyarıda çalacak ses, mod, alarm/müezzin ve çalma süresi tamamen birbirinden bağımsız ayarlanabilir.
-  - İsteğe bağlı **Ön Uyarı Bildirimi** (10, 15, 20, 30 veya 45 dakika önce) ve ön uyarı için bağımsız vakit seçimi.
+  - İsteğe bağlı **Ön Uyarı Bildirimi** (hazır kutucuklar veya `1..120 dk` özel dakika girişi) ve ön uyarı için bağımsız vakit seçimi.
 - **Ana Ekran Widget'ı & Bildirim Ekranı Kartı:**
   - İsteğe bağlı 4×2 koyu tema Ana Ekran Widget'ı.
   - İsteğe bağlı sessiz Bildirim Çekmecesi özet kartı.
